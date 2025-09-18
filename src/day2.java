@@ -3,7 +3,7 @@
     public class day2{
 
         public static void main(String[] args) {
-  /*
+
    //EVEN And odd
     Scanner sc = new Scanner(System.in);
     System.out.println("Enter the value of a");
@@ -97,17 +97,10 @@
         int number = sc .nextInt();
 
         String type = (number % 2 == 0) ? "even" : "odd";
-        System.out.println( type);*/
+        System.out.println( type);
 
             //pass or fail
-            Scanner sc = new Scanner (System.in);
-            System.out.println("enter the marks of student ");
-            int marks = sc.nextInt();
-            if(marks>=33){
-                System.out.println("pass");
-            } else {
-                System.out.println("fail");
-            }
+
 
         }
     }
