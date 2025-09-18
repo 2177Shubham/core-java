@@ -55,6 +55,7 @@ var myString = "Hello"; // String
 
 
 //TYPE CASTING
+
   int myInt = 9;
     double myDouble = myInt; // Automatic casting: int to double
 
