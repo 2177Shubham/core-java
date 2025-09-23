@@ -5,11 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="46619a6c-2071-48c6-ade4-86c14fb1caf9" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/DAY1.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/DAY2.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/DAY3.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/DAY4.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/dayfirst.java" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -49,6 +46,7 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Application.DAY4.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
@@ -66,6 +64,20 @@
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
+  <component name="RunManager">
+    <configuration name="DAY4" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="DAY4" />
+      <module name="core-java" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.DAY4" />
+      </list>
+    </recent_temporary>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -82,7 +94,8 @@
       <option name="presentableId" value="Default" />
       <updated>1758478516103</updated>
       <workItem from="1758478517793" duration="2381000" />
-      <workItem from="1758548683682" duration="1417000" />
+      <workItem from="1758548683682" duration="2521000" />
+      <workItem from="1758627566616" duration="1102000" />
     </task>
     <servers />
   </component>
